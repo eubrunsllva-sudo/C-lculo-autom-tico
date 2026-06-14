@@ -8,25 +8,38 @@ export const CATALOGO = {
   'BCD 120G 100 MM': 'BCD', 'BCD 85G 111 MM': 'BCD',
 
   // BOPP Branco Fosco – AC10
+  'BOPP BCO FOS AC10 126G 112 MM': 'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 126G 114 MM': 'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 126G 115 MM': 'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 126G 122 MM': 'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 126G 160 MM': 'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 126G 168 MM': 'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 126G 181 MM': 'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 126G 212 MM': 'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 126G 236 MM': 'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 126G 255 MM': 'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 126G 65 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 126G 68 MM':  'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 126G 76 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 126G 79 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 126G 84 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 126G 91 MM':  'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 126G 96 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 66 MM':       'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 78 MM':       'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 98 MM':       'BOPP Branco Fosco',
+
   // BOPP Branco Fosco – AC10 CRN
   'BOPP BCO FOS AC10 CRN 126G 100 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 1000 MM': 'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 105 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 106 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 111 MM':  'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 CRN 126G 120 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 125 MM':  'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 CRN 126G 128 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 132 MM':  'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 CRN 126G 134 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 136 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 142 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 150 MM':  'BOPP Branco Fosco',
@@ -39,8 +52,10 @@ export const CATALOGO = {
   'BOPP BCO FOS AC10 CRN 126G 196 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 206 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 222 MM':  'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 CRN 126G 228 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 233 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 250 MM':  'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 CRN 126G 264 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 500 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 58 MM':   'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 71 MM':   'BOPP Branco Fosco',
@@ -48,6 +63,8 @@ export const CATALOGO = {
   'BOPP BCO FOS AC10 CRN 126G 80 MM':   'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 CRN 126G 93 MM':   'BOPP Branco Fosco',
   'BOPP BCO FOS AC10 TC 126G 100 MM':   'BOPP Branco Fosco',
+  'BOPP BCO FOS AC10 CRN TOP COATING 126G 750 MM': 'BOPP Branco Fosco',
+
   // BOPP Branco Fosco – BO10
   'BOPP BCO FOS BO10 126G 1000 MM': 'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 126G 106 MM':  'BOPP Branco Fosco',
@@ -56,7 +73,9 @@ export const CATALOGO = {
   'BOPP BCO FOS BO10 126G 132 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 126G 150 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 126G 153 MM':  'BOPP Branco Fosco',
+  'BOPP BCO FOS BO10 126G 168 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 126G 74 MM':   'BOPP Branco Fosco',
+  'BOPP BCO FOS BO10 126G 75 MM':   'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 126G 175 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 126G 182 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 126G 500 MM':  'BOPP Branco Fosco',
@@ -65,9 +84,11 @@ export const CATALOGO = {
   'BOPP BCO FOS BO10 126G 90 MM':   'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 126G PONTAS':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO10 151G 192 MM':  'BOPP Branco Fosco',
+
   // BOPP Branco Fosco – BO30
   'BOPP BCO FOS BO30 151G 100 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO30 151G 1000 MM': 'BOPP Branco Fosco',
+  'BOPP BCO FOS BO30 151G 111 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO30 151G 112 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO30 151G 118 MM':  'BOPP Branco Fosco',
   'BOPP BCO FOS BO30 151G 204 MM':  'BOPP Branco Fosco',
@@ -81,7 +102,7 @@ export const CATALOGO = {
   'BOPP BCO FOS BO30 151G 84 MM':   'BOPP Branco Fosco',
   'BOPP BCO FOS BO30 151G 88 MM':   'BOPP Branco Fosco',
   'BOPP BCO FOS BO30 PONTAS':       'BOPP Branco Fosco',
-  'BOPP BCO FOS AC10 CRN TOP COATING 126G 750 MM': 'BOPP Branco Fosco',
+
   'BOPP BRANCO FLEXIVEL 26 MICRAS 19G 185 MM': 'BOPP Branco Fosco',
   'BOPP CORONA AC10 126G 222 MM': 'Outros BOPP',
   'BOPP CORONA AC10 126G 250 MM': 'Outros BOPP',
@@ -99,8 +120,8 @@ export const CATALOGO = {
   'BOPP HOLOGRAFIC LS-020 (CIRCULO) 200 MM': 'Holografia',
   'BOPP HOLOGRAFIC LS-020 (CIRCULO) 220 MM': 'Holografia',
   'BOPP HOLOGRAFIC LS-020 (CIRCULO) 80 MM':  'Holografia',
-  'HOLOGRAFIA LS-020 111 MM':                 'Holografia',
-  'HOLOGRAFIA LS-020 111 MM (BOLINHA)':       'Holografia',
+  'HOLOGRAFIA LS-020 111 MM':                'Holografia',
+  'HOLOGRAFIA LS-020 111 MM (BOLINHA)':      'Holografia',
 
   // BOPP Metalizado
   'BOPP METALIZ AC10 126G 1000 MM': 'BOPP Metalizado',
@@ -175,7 +196,7 @@ export const CATALOGO = {
   'BOPP TRANSPARENTE AC10 132G 93 MM':  'BOPP Transparente',
   'BOPP TRANSPARENTE AC10 132G PONTAS': 'BOPP Transparente',
 
-  // Cartões
+  // Cartões & Papéis
   'CARTAO 85G 111 MM': 'Cartões', 'CARTAO 85G 91 MM': 'Cartões',
   'CARTAO 150G PONTAS': 'Cartões', 'CARTAO 150G 113 MM': 'Cartões',
   'CARTAO 150G INVIOLAVEL PONTAS': 'Cartões',
@@ -206,6 +227,7 @@ export const CATALOGO = {
   'CARTAO TRIPLEX 225G 111 MM': 'Cartões', 'CARTAO TRIPLEX 225G 200 MM': 'Cartões',
   'CARTAO TRIPLEX 225G 220 MM': 'Cartões', 'CARTAO TRIPLEX 225G 250 MM': 'Cartões',
   'CARTAO TRIPLEX 225G PONTAS': 'Cartões', 'CARTAO TRIPLEX 265G 660 MM': 'Cartões',
+  'PAPEL TIMBO 790 MM': 'Cartões',
 
   // Cetim
   'CETIM HMI 15 MM': 'Cetim',  'CETIM HMI 150 MM': 'Cetim',
@@ -302,6 +324,8 @@ export const CATALOGO = {
   'TERMICO AC10 155G 97 MM': 'Térmico',  'TERMICO AC10 PONTAS 155G': 'Térmico',
   'TERMICO BO10 155G 1000 MM': 'Térmico','TERMICO BO10 155G 106 MM': 'Térmico',
   'TERMICO BO10 155G 111 MM': 'Térmico', 'TERMICO BO10 155G 126 MM': 'Térmico',
+  'TERMICO BO10 155G 128 MM': 'Térmico', 'TERMICO BO10 155G 155 MM': 'Térmico',
+  'TERMICO BO10 160 MM': 'Térmico',
   'TERMICO BO10 155G 168 MM': 'Térmico', 'TERMICO BO10 155G 214 MM': 'Térmico',
   'TERMICO BO10 155G 222 MM': 'Térmico', 'TERMICO BO10 155G 288 MM': 'Térmico',
   'TERMICO BO10 155G 303 MM': 'Térmico', 'TERMICO BO10 155G 316 MM': 'Térmico',

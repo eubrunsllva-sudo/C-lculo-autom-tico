@@ -45,6 +45,7 @@ export const processarPDF = async (arquivo) => {
 
   let todasPalavras = [];
   let eEst02 = false;
+  let eEst04 = false;
 
   for (let i = 1; i <= pdf.numPages; i++) {
     const page = await pdf.getPage(i);
@@ -54,14 +55,23 @@ export const processarPDF = async (arquivo) => {
     for (const item of content.items) {
       const x0 = item.transform[4];
       const top = viewport.height - item.transform[5];
-      if (item.str.includes('Abaixo do P.P.')) eEst02 = true;
-      if (item.str.trim()) {
-        todasPalavras.push({ text: item.str.trim(), x0, top, pagina: i });
+      const texto = item.str.trim();
+
+      // Detecta qual é o relatório
+      if (texto.includes('Abaixo do P.P.')) eEst02 = true;
+      if (texto.toLowerCase().includes('balanco por material') || texto.toLowerCase().includes('balanço por material')) {
+        eEst04 = true;
+      }
+
+      if (texto) {
+        todasPalavras.push({ text: texto, x0, top, pagina: i });
       }
     }
   }
 
-  const tipoRelatorio = eEst02 ? 'EST02 — Ponto de Pedir' : 'EST01 — Estoque - Empenho';
+  let tipoRelatorio = 'EST01 — Estoque - Empenho';
+  if (eEst02) tipoRelatorio = 'EST02 — Ponto de Pedir';
+  if (eEst04) tipoRelatorio = 'EST04 — Balanço de Estoque';
 
   // Agrupa palavras por linha (página + posição vertical)
   const linhaMap = {};
@@ -86,11 +96,23 @@ export const processarPDF = async (arquivo) => {
     const descTexto = limparDescricao(descWords.join(' '));
     if (!descTexto) continue;
 
-    // Valor negativo (área faltante)
-    const negativo = linha.find(w => /^-[\d.,]+$/.test(w.text));
-    if (!negativo) continue;
+    let areaFaltante = 0;
 
-    const areaFaltante = Math.abs(converterNumeroBr(negativo.text));
+    // Lógica condicional de extração baseada no tipo de relatório
+    if (eEst04) {
+      // No EST04 (Balanço), o valor alvo é a "Qtd.estoque" (número positivo após a descrição)
+      const numerosDepoisDesc = linha.filter(w => w.x0 > 235 && /^[\d.,]+$/.test(w.text));
+      if (numerosDepoisDesc.length > 0) {
+        areaFaltante = Math.abs(converterNumeroBr(numerosDepoisDesc[0].text));
+      }
+    } else {
+      // No EST01/EST02, o valor alvo é o último déficit (número negativo)
+      const negativo = linha.find(w => /^-[\d.,]+$/.test(w.text));
+      if (negativo) {
+        areaFaltante = Math.abs(converterNumeroBr(negativo.text));
+      }
+    }
+
     if (areaFaltante <= 0) continue;
 
     // Largura em mm
